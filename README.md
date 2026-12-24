@@ -1,2 +1,3 @@
-# modulkonseling
-E-Modul Ajar MK Konseling (PK662424) - Prodi Sarjana Terapan Promosi Kesehatan Poltekkes Kemenkes Malang
+# E-Modul Ajar MK Konseling
+
+Program Studi Sarjana Terapan Promosi Kesehatan, Poltekkes Kemenkes Malang. Situs statis (HTML) untuk Vercel.
